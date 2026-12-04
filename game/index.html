@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kestrel Expedition — a space exploration game</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hud" class="hidden">
+    <div id="hud-top">
+      <div class="panel" id="ship-panel">
+        <div class="bar-row"><span class="bar-label">FUEL</span><div class="bar"><div id="fuel-fill" class="fill fuel"></div></div><span id="fuel-num" class="bar-num">100</span></div>
+        <div class="bar-row"><span class="bar-label">HULL</span><div class="bar"><div id="hull-fill" class="fill hull"></div></div><span id="hull-num" class="bar-num">100</span></div>
+        <div class="bar-row"><span class="bar-label">SPEED</span><span id="speed-num" class="bar-num">0 m/s</span></div>
+      </div>
+      <div class="panel" id="mission-panel">
+        <div id="clock">T-04:00</div>
+        <div id="credits">◈ 0 CR</div>
+        <div id="objective">Survey 5 worlds — bank samples at Haven Ring</div>
+      </div>
+      <div class="panel" id="cargo-panel">
+        <div class="bar-row"><span class="bar-label">SAMPLES</span><span id="samples-num" class="bar-num">0 / 5</span></div>
+        <div class="bar-row"><span class="bar-label">FINDINGS</span><span id="findings-num" class="bar-num">0 / 7</span></div>
+      </div>
+    </div>
+    <div id="log-panel" class="panel">
+      <div class="panel-title">DISCOVERY LOG</div>
+      <ul id="log"></ul>
+    </div>
+    <div id="toast"></div>
+    <div id="hint">WASD / arrows — thrust &nbsp;·&nbsp; click a planet — scan &nbsp;·&nbsp; Space — brake &nbsp;·&nbsp; P — pause &nbsp;·&nbsp; M — mute</div>
+  </div>
+  <div id="overlay" class="hidden"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
